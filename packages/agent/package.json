@@ -19,7 +19,7 @@
     "@earendil-works/chord": "catalog:",
     "@earendil-works/pi-ai": "catalog:",
     "@earendil-works/pi-durable": "catalog:",
-    "@earendil-works/pi-mcp": "1.6.1",
+    "@earendil-works/pi-mcp": "1.7.0",
     "croner": "^11.0.1",
     "typebox": "^1.4.7"
   },
